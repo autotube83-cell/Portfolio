@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jeremy Ian Salinas | Portfolio</title>
+
+  <!-- Google Fonts: Syne (headings) + DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- =============================================
+       STICKY NAVIGATION BAR
+       ============================================= -->
+  <nav id="navbar">
+    <div class="nav-inner">
+
+      <!-- Logo / Brand Name -->
+      <a href="#hero" class="nav-logo">JIS<span class="dot">.</span></a>
+
+      <!-- Hamburger button (visible on mobile) -->
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <!-- Navigation Links -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about"   class="nav-link">About</a></li>
+        <li><a href="#skills"  class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </nav><!-- /navbar -->
+
+
+  <!-- =============================================
+       HERO SECTION
+       ============================================= -->
+  <section id="hero">
+
+    <!-- Decorative background grid lines -->
+    <div class="hero-grid" aria-hidden="true"></div>
+
+    <!-- Floating glowing orbs for atmosphere -->
+    <div class="orb orb-1" aria-hidden="true"></div>
+    <div class="orb orb-2" aria-hidden="true"></div>
+
+    <div class="hero-content">
+
+      <!-- Greeting tag -->
+      <p class="hero-tag">👋 Hello, World!</p>
+
+      <!-- Name with typing animation -->
+      <h1 class="hero-name">
+        I'm <span class="typed-name" id="typedName"></span>
+        <span class="cursor" aria-hidden="true">|</span>
+      </h1>
+
+      <!-- Role / tagline -->
+      <p class="hero-role">
+        Beginner Developer &nbsp;·&nbsp; Future IT Professional &nbsp;·&nbsp; Creative Learner
+      </p>
+
+      <!-- Short motivational intro -->
+      <p class="hero-intro">
+        Every expert was once a beginner. I'm building my path in technology —
+        one project, one line of code, and one lesson at a time.
+      </p>
+
+      <!-- CTA Buttons -->
+      <div class="hero-buttons">
+        <a href="#skills"  class="btn btn-primary">View My Skills</a>
+        <a href="JEREMY_IAN_SALINAS_CV.pdf" class="btn btn-secondary" download>
+          Download CV
+        </a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+
+    </div><!-- /hero-content -->
+
+    <!-- Scroll cue arrow -->
+    <a href="#about" class="scroll-cue" aria-label="Scroll down">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M12 5v14M5 12l7 7 7-7"/>
+      </svg>
+    </a>
+
+  </section><!-- /hero -->
+
+
+  <!-- =============================================
+       ABOUT ME SECTION
+       ============================================= -->
+  <section id="about" class="section reveal">
+
+    <div class="container">
+
+      <!-- Section label -->
+      <p class="section-label">Get to know me</p>
+      <h2 class="section-title">About <span class="accent">Me</span></h2>
+
+      <div class="about-grid">
+
+        <!-- Left: avatar / decorative card -->
+        <div class="about-visual">
+          <div class="avatar-card">
+            <!-- Initials avatar -->
+            <div class="avatar-initials">JIS</div>
+            <div class="avatar-badge">
+              <span>🎓</span> BS Information Technology
+            </div>
+            <div class="avatar-badge">
+              <span>📍</span> Pulilan, Bulacan
+            </div>
+            <div class="avatar-badge">
+              <span>🏫</span> Bulacan State University
+            </div>
+          </div>
+        </div><!-- /about-visual -->
+
+        <!-- Right: text content -->
+        <div class="about-text">
+
+          <p class="about-para">
+            Hi! I'm <strong>Jeremy Ian Salinas</strong> — an aspiring IT professional
+            from Pulilan, Bulacan, currently finishing my
+            <strong>Bachelor of Science in Information Technology</strong> at
+            Bulacan State University (Class of 2026).
+          </p>
+
+          <p class="about-para">
+            My journey in tech started with curiosity — wondering how websites work,
+            how apps are made, and how technology shapes our world. That curiosity
+            pushed me to learn, experiment, and build. I've worked on real-world
+            projects, completed my internship in network administration, and developed
+            a full-stack web application deployed for an actual company.
+          </p>
+
+          <p class="about-para">
+            I'm still at the beginning of a long road, and I'm proud of that. Every
+            challenge is a classroom. My dream is to grow into a well-rounded developer
+            who creates technology that genuinely helps people.
+          </p>
+
+          <!-- Goals list -->
+          <ul class="goals-list">
+            <li>🚀 Land my first professional role in web development</li>
+            <li>💡 Deepen skills in full-stack development and UI/UX design</li>
+            <li>🌐 Build solutions that make a real difference</li>
+            <li>📚 Never stop learning — every day is a new lesson</li>
+          </ul>
+
+        </div><!-- /about-text -->
+
+      </div><!-- /about-grid -->
+
+    </div><!-- /container -->
+
+  </section><!-- /about -->
+
+
+  <!-- =============================================
+       SKILLS SECTION
+       ============================================= -->
+  <section id="skills" class="section reveal">
+
+    <div class="container">
+
+      <p class="section-label">What I'm learning</p>
+      <h2 class="section-title">My <span class="accent">Skills</span></h2>
+
+      <!-- Skill cards grid -->
+      <div class="skills-grid">
+
+        <!-- --- SKILL CARD TEMPLATE ---
+             To add a skill: copy one <div class="skill-card"> block,
+             change the emoji, name, level %, and description. -->
+
+        <div class="skill-card">
+          <div class="skill-icon">🌐</div>
+          <h3 class="skill-name">HTML &amp; CSS</h3>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-level="80"></div>
+          </div>
+          <p class="skill-level-label">Comfortable</p>
+          <p class="skill-desc">Structuring content and styling responsive layouts.</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">⚡</div>
+          <h3 class="skill-name">JavaScript</h3>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-level="60"></div>
+          </div>
+          <p class="skill-level-label">Learning</p>
+          <p class="skill-desc">DOM manipulation, events, and basic logic.</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">⚛️</div>
+          <h3 class="skill-name">React.js</h3>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-level="55"></div>
+          </div>
+          <p class="skill-level-label">Learning</p>
+          <p class="skill-desc">Building interactive UIs with components and hooks.</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">🐘</div>
+          <h3 class="skill-name">PHP / Laravel</h3>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-level="65"></div>
+          </div>
+          <p class="skill-level-label">Practising</p>
+          <p class="skill-desc">Backend APIs and server-side logic with Laravel.</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">🗄️</div>
+          <h3 class="skill-name">MySQL / Databases</h3>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-level="65"></div>
+          </div>
+          <p class="skill-level-label">Practising</p>
+          <p class="skill-desc">Designing schemas, CRUD operations, and queries.</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">🎨</div>
+          <h3 class="skill-name">UI/UX Principles</h3>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-level="55"></div>
+          </div>
+          <p class="skill-level-label">Learning</p>
+          <p class="skill-desc">Figma wireframes, accessibility, and user-centered design.</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">🔌</div>
+          <h3 class="skill-name">Basic Networking</h3>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-level="50"></div>
+          </div>
+          <p class="skill-level-label">Beginner</p>
+          <p class="skill-desc">Wi-Fi troubleshooting and network device inspection.</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">🧠</div>
+          <h3 class="skill-name">Problem Solving</h3>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-level="75"></div>
+          </div>
+          <p class="skill-level-label">Growing</p>
+          <p class="skill-desc">Logical thinking, debugging, and finding creative fixes.</p>
+        </div>
+
+      </div><!-- /skills-grid -->
+
+      <!-- CV download card -->
+      <div class="cv-card reveal">
+        <div class="cv-card-text">
+          <h3>Want the full picture?</h3>
+          <p>Download my CV for a complete overview of my experience, education, and projects.</p>
+        </div>
+        <a href="JEREMY_IAN_SALINAS_CV.pdf" class="btn btn-primary" download>
+          📄 Download My CV
+        </a>
+      </div>
+
+    </div><!-- /container -->
+
+  </section><!-- /skills -->
+
+
+  <!-- =============================================
+       PROJECTS SECTION
+       ============================================= -->
+  <section id="projects" class="section reveal">
+
+    <div class="container">
+
+      <p class="section-label">Things I've built</p>
+      <h2 class="section-title">My <span class="accent">Projects</span></h2>
+
+      <div class="projects-grid">
+
+        <!-- PROJECT CARD 1 -->
+        <div class="project-card">
+          <div class="project-header">
+            <span class="project-badge">Full-Stack</span>
+            <div class="project-links">
+              <a href="https://nurevolifeph.com/" target="_blank" rel="noopener" class="project-link-btn">
+                🔗 Live Site
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">NU Revolife International Inc.</h3>
+          <p class="project-desc">
+            A full-stack web application built with <strong>Laravel</strong> (backend &amp; REST APIs)
+            and <strong>React.js + Tailwind CSS</strong> (frontend). Deployed on Hostinger
+            for a real company client — my first professional web project.
+          </p>
+          <div class="project-tags">
+            <span>Laravel</span>
+            <span>React.js</span>
+            <span>Tailwind CSS</span>
+            <span>REST API</span>
+            <span>Hostinger</span>
+          </div>
+        </div><!-- /project-card -->
+
+        <!-- PROJECT CARD 2 -->
+        <div class="project-card">
+          <div class="project-header">
+            <span class="project-badge featured">Capstone</span>
+            <div class="project-links">
+              <a href="https://aliceblue-hyena-761690.hostingersite.com/" target="_blank" rel="noopener" class="project-link-btn">
+                🔗 Live Site
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Clinic Booking System</h3>
+          <p class="project-desc">
+            <em>"Click, Set, and Book"</em> — a web-based clinic scheduling system with
+            secure authentication, real-time appointment booking/rescheduling,
+            dashboard, notifications, and user profiles.
+          </p>
+          <div class="project-tags">
+            <span>PHP</span>
+            <span>MySQL</span>
+            <span>HTML/CSS</span>
+            <span>Hostinger</span>
+            <span>Scheduling</span>
+          </div>
+        </div><!-- /project-card -->
+
+        <!-- PROJECT CARD 3 — placeholder for future projects -->
+        <div class="project-card project-card--soon">
+          <div class="project-header">
+            <span class="project-badge">Coming Soon</span>
+          </div>
+          <h3 class="project-title">Next Project 🚧</h3>
+          <p class="project-desc">
+            Always building! My next project is currently in progress.
+            Stay tuned for something new — I'm always learning and creating.
+          </p>
+          <div class="project-tags">
+            <span>TBA</span>
+          </div>
+        </div><!-- /project-card -->
+
+      </div><!-- /projects-grid -->
+
+    </div><!-- /container -->
+
+  </section><!-- /projects -->
+
+
+  <!-- =============================================
+       CONTACT SECTION
+       ============================================= -->
+  <section id="contact" class="section reveal">
+
+    <div class="container">
+
+      <p class="section-label">Let's connect</p>
+      <h2 class="section-title">Get in <span class="accent">Touch</span></h2>
+
+      <p class="contact-intro">
+        I'm always open to opportunities, collaborations, or just a friendly chat about
+        tech. Whether you're a recruiter, a fellow student, or someone with a cool idea —
+        feel free to reach out! 😊
+      </p>
+
+      <div class="contact-grid">
+
+        <!-- Left: Contact form -->
+        <form class="contact-form" id="contactForm">
+
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="e.g. Juan dela Cruz" required />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Your Email</label>
+            <input type="email" id="email" name="email" placeholder="yourname@email.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="message">Your Message</label>
+            <textarea id="message" name="message" rows="5"
+              placeholder="Hi Jeremy, I'd love to connect about..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary full-width">
+            Send Message ✉️
+          </button>
+
+          <!-- Success / error feedback (shown by JS) -->
+          <p class="form-feedback" id="formFeedback"></p>
+
+        </form><!-- /contact-form -->
+
+        <!-- Right: Social links -->
+        <div class="contact-info">
+
+          <h3 class="contact-info-title">Or find me here</h3>
+
+          <!-- Email -->
+          <a href="mailto:jeremyiansalinasoct11@gmail.com" class="contact-card">
+            <span class="contact-card-icon">📧</span>
+            <div>
+              <p class="contact-card-label">Email</p>
+              <p class="contact-card-value">jeremyiansalinasoct11@gmail.com</p>
+            </div>
+          </a>
+
+          <!-- LinkedIn -->
+          <a href="https://linkedin.com/in/jeremy-ian-salinas-b026a33ab"
+             target="_blank" rel="noopener" class="contact-card">
+            <span class="contact-card-icon">💼</span>
+            <div>
+              <p class="contact-card-label">LinkedIn</p>
+              <p class="contact-card-value">Jeremy Ian Salinas</p>
+            </div>
+          </a>
+
+          <!-- Facebook placeholder -->
+          <a href="#" class="contact-card">
+            <span class="contact-card-icon">📘</span>
+            <div>
+              <p class="contact-card-label">Facebook</p>
+              <p class="contact-card-value">Add your Facebook link here</p>
+            </div>
+          </a>
+
+          <!-- Phone -->
+          <a href="tel:09611221263" class="contact-card">
+            <span class="contact-card-icon">📱</span>
+            <div>
+              <p class="contact-card-label">Phone</p>
+              <p class="contact-card-value">0961 122 1263</p>
+            </div>
+          </a>
+
+        </div><!-- /contact-info -->
+
+      </div><!-- /contact-grid -->
+
+    </div><!-- /container -->
+
+  </section><!-- /contact -->
+
+
+  <!-- =============================================
+       FOOTER
+       ============================================= -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <p class="footer-brand">Jeremy Ian Salinas</p>
+      <p class="footer-quote">
+        "I'm a beginner, but I'm passionate, learning every day, and building my future in technology."
+      </p>
+      <p class="footer-copy">© 2026 Jeremy Ian Salinas · Built with ❤️ and lots of coffee ☕</p>
+    </div>
+  </footer>
+
+
+  <!-- Main Script -->
+  <script src="script.js"></script>
+
+</body>
+</html>
